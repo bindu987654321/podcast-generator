@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y \
  && rm -rf /var/lib/apt/lists/*
 
 # Install Python dependencies
-RUN pip3 install --no-cache-dir pyYAML
+RUN pip3 install --no-cache-dir PyYAML
 
 # Copy files
 COPY feed.py /usr/bin/feed.py
