@@ -1,5 +1,6 @@
 name: "Podcast Generator"
-description: "A short description of what this action does"
+author: "Bindu"
+description: "Generates a feed for a podcast from a YAML file"
 runs:
   using: "docker"
   image: "Dockerfile"
@@ -8,9 +9,10 @@ branding:
   color: "red"
 inputs:
   email:
-    description: "Email of the GitHub actor"
-    default: "${{ github.actor }}@localhost"
+    description: The commiter's email address
+    required: true
+    default: ${{ github.actor }}@localhost
   name:
-   description: "Name of the GitHub actor"
-   required: true
-   default: "${{ github.actor }}"
+    description: The committer's name
+    required: true
+    default: ${{ github.actor }}
